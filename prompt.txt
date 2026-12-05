@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "Gold or Bitcoin: One Line, One Year Out" (slug u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223) — one line of plain text, a year from today, gold or Bitcoin as the better store of value, and why. Built with the brainstorming skill for the angle, then a stdlib-only main.py that writes the single 135-character entry line to /output/entry.txt.
